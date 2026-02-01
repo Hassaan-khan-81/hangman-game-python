@@ -192,7 +192,7 @@ By building this project, I learned:
 
 ## 👨‍💻 Author
 
-**Internship Task 1**
+**Hassaan**
 
 ---
 
@@ -205,7 +205,6 @@ This project is licensed under the MIT License - feel free to use it for learnin
 ## 🌟 Acknowledgments
 
 - This project was created as part of my internship program
-- Thanks to my mentors for the guidance!
 
 ---
 
